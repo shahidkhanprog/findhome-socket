@@ -1,0 +1,19 @@
+{
+  "name": "realtime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Socket.IO real-time messaging service",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "check": "node --check app.js && node --check socket.js && node --check src/config/env.js && node --check src/sockets/index.js && node --check src/sockets/services/presence.service.js && node --check src/sockets/handlers/connection.handler.js && node --check src/sockets/handlers/message.handler.js && node --check src/sockets/handlers/typing.handler.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
